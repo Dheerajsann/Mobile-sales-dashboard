@@ -1,66 +1,93 @@
+# 📱 Mobile Sales Dashboard — Power BI
 
-# 📱 Mobile Sales Dashboard – Power BI
+## 📌 Project Overview
 
-##  Overview
-This repository contains an **interactive Mobile Sales Dashboard** developed using **Power BI** to analyze mobile phone sales across different cities, brands, models, time periods, and payment methods.  
-The dashboard provides a comprehensive view of **sales performance, transaction behavior, and customer purchasing patterns**.
+An interactive **Power BI dashboard** built to analyze mobile sales performance across India. The dashboard transforms sales data into meaningful KPIs and visual insights to support performance monitoring and business analysis.
 
----
+## 📊 Dashboard Highlights
 
-##  Objectives
-- Monitor overall mobile sales and transaction performance
-- Analyze sales trends across months and days
-- Identify top-performing cities and mobile models
-- Understand customer payment preferences
-- Support data-driven business and sales decisions
+* **₹769M+** in total mobile sales
+* Transaction and quantity analysis
+* Average Selling Price (ASP)
+* Sales performance analysis
+* Interactive filtering using Power BI slicers
+* India-wide sales analysis
 
----
+## 🔍 Key Analysis
 
-##  Key KPIs
-- **Total Sales:** 769M
-- **Total Quantity Sold:** 19K
-- **Total Transactions:** 4K
-- **Average Selling Price:** 40K
+The dashboard provides insights into:
 
----
+* 📈 Overall sales performance
+* 💰 Revenue generated from mobile sales
+* 🛒 Transaction volume
+* 📦 Quantity sold
+* 💵 Average Selling Price
+* 🇮🇳 Sales performance across India
+* 🔎 Interactive analysis using slicers and filters
 
-## 📈 Dashboard Features
+## 🛠️ Tools & Technologies
 
-###  Time-Based Analysis
-- Month-wise slicer (January to December) for dynamic analysis
-- Daily quantity trend to identify demand fluctuations
+**Business Intelligence**
 
-###  City-wise Sales Analysis
-- Geographic visualization showing **total sales by city**
-- Helps identify high-revenue and high-demand regions
+* Power BI
+* Power Query
 
-###  Mobile Model Performance
-- Comparison of total sales across mobile models such as:
-  - iPhone SE
-  - OnePlus Nord
-  - Galaxy Note 20
-- Enables product-level performance evaluation
+**Data Analysis**
 
-###  Payment Method Insights
-- Breakdown of transactions by payment method:
-  - UPI
-  - Debit Card
-  - Credit Card
-  - Cash
-- Helps understand customer payment behavior
+* Data Cleaning
+* Data Transformation
+* Data Validation
+* KPI Analysis
+* Trend Analysis
 
-###  Interactive Filters
-- Mobile Brand filter
-- Mobile Model filter
-- Month selector for flexible analysis
+**Data Source**
 
----
+* Microsoft Excel
 
-##  Tools & Technologies
-- Power BI
-- DAX (Measures and calculated columns)
-- Data Modeling
-- Data Visualization & KPI Reporting
+## 📁 Project Structure
+
+```text
+Mobile-sales-dashboard/
+│
+├── mobile_sales_dashboard.pbix
+├── mobile_sales_dashboard.pdf
+├── Mobile_sales_dashboard.xlsx
+└── README.md
+```
+
+### 📄 Files
+
+| File                          | Description                    |
+| ----------------------------- | ------------------------------ |
+| `mobile_sales_dashboard.pbix` | Interactive Power BI dashboard |
+| `mobile_sales_dashboard.pdf`  | Dashboard preview              |
+| `Mobile_sales_dashboard.xlsx` | Source dataset                 |
+| `README.md`                   | Project documentation          |
+
+## 🖥️ Dashboard Preview
+
+The PDF file included in this repository provides a preview of the dashboard.
+
+For the complete interactive experience, open the `.pbix` file using **Microsoft Power BI Desktop**.
+
+## 🎯 Project Objective
+
+The objective of this project was to transform raw mobile sales data into an interactive business intelligence dashboard that makes key sales metrics easier to analyze and interpret.
+
+## 💡 Skills Demonstrated
+
+* Data Cleaning & Transformation
+* Data Analysis
+* KPI Development
+* Business Intelligence
+* Power BI Dashboard Development
+* Data Visualization
+* Interactive Reporting
+* Business Insights
+
+## 🚀 Outcome
+
+The dashboard provides a consolidated view of mobile sales performance and enables users to interactively explore key metrics and identify sales trends.
 
 ---
 
